@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login Page</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        .login-container {
+            width: 400px;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .formelements {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+        }
+
+        .submitbutton {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h2>Login</h2>
+
+        <form class="formelements">
+
+            <label for="username">Username</label>
+            <input type="text" id="username"
+                   placeholder="Enter username">
+
+            <label for="password">Password</label>
+            <input type="password" id="password"
+                   placeholder="Enter password">
+
+            <div class="submitbutton">
+                <button type="submit">Login</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
